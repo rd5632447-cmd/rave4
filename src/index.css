@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 0%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+    --primary: 210 100% 35%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 0%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 0 0% 96%;
+    --accent-foreground: 0 0% 0%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 85%;
+    --input: 0 0% 85%;
+    --ring: 210 100% 35%;
+    --radius: 0rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+}
+
+/* Custom styles for CenturyLink */
+.centurylink-input {
+  border: none;
+  border-bottom: 1px solid #ccc;
+  padding: 12px 0;
+  font-size: 16px;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.2s;
+  background: transparent;
+}
+
+.centurylink-input:focus {
+  border-bottom-color: #0078d4;
+}
+
+.centurylink-input::placeholder {
+  color: #666;
+}
+
+.centurylink-checkbox {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 1px solid #666;
+  border-radius: 2px;
+  cursor: pointer;
+  position: relative;
+}
+
+.centurylink-checkbox:checked {
+  background-color: #0078d4;
+  border-color: #0078d4;
+}
+
+.centurylink-checkbox:checked::after {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 1px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.centurylink-button {
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.2s;
+}
+
+.centurylink-button:hover {
+  background-color: #005a9e;
+}
+
+.centurylink-link {
+  color: #0078d4;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.centurylink-link:hover {
+  text-decoration: underline;
+}
+
+/* Geometric shapes */
+.geometric-shape {
+  position: absolute;
+  background-color: #e8e8e8;
+}
